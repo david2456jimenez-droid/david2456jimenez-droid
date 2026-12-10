@@ -33,34 +33,11 @@ Meta: montar mi propio negocio de tecnología. 🚀
 <img src="assets/divider.svg" width="100%" height="4"/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=david2456jimenez-droid&show_icons=true&hide_border=true&locale=es&bg_color=0d1117&title_color=ef476f&icon_color=ffd166&text_color=a8a3c7&ring_color=7b5cff" alt="Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=david2456jimenez-droid&layout=compact&hide_border=true&locale=es&bg_color=0d1117&title_color=ef476f&text_color=a8a3c7" alt="Lenguajes"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=david2456jimenez-droid&hide_border=true&locale=es&background=0d1117&stroke=2a2350&ring=ef476f&fire=ffd166&currStreakNum=ffd166&currStreakLabel=ef476f&sideNums=e6edf3&sideLabels=a8a3c7&dates=a8a3c7" alt="Racha"/>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/david2456jimenez-droid/david2456jimenez-droid/output/snake-atardecer.svg" alt="Serpiente de contribuciones"/>
-</p>
-
-### Proyectos destacados
-<img src="assets/divider.svg" width="100%" height="4"/>
-
-<p align="center">
-  <a href="https://github.com/david2456jimenez-droid/ConsolaFivem">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=david2456jimenez-droid&repo=ConsolaFivem&hide_border=true&locale=es&bg_color=13132b&title_color=ffd166&icon_color=ffd166&text_color=a8a3c7" alt="ConsolaFivem"/>
-  </a>
-  <a href="https://github.com/david2456jimenez-droid/FastBite">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=david2456jimenez-droid&repo=FastBite&hide_border=true&locale=es&bg_color=13132b&title_color=ef476f&icon_color=ef476f&text_color=a8a3c7" alt="FastBite"/>
-  </a>
-  <a href="https://github.com/david2456jimenez-droid/TaskFlow-API">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=david2456jimenez-droid&repo=TaskFlow-API&hide_border=true&locale=es&bg_color=13132b&title_color=7b5cff&icon_color=7b5cff&text_color=a8a3c7" alt="TaskFlow API"/>
-  </a>
-  <a href="https://github.com/david2456jimenez-droid/CineControl">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=david2456jimenez-droid&repo=CineControl&hide_border=true&locale=es&bg_color=13132b&title_color=a99bff&icon_color=a99bff&text_color=a8a3c7" alt="CineControl"/>
-  </a>
 </p>
 
 <img src="assets/divider.svg" width="100%" height="4"/>
