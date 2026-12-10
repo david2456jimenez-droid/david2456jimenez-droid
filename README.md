@@ -30,7 +30,7 @@ Meta: montar mi propio negocio de tecnología. 🚀
 </p>
 
 ### Estadísticas
-<img src="assets/divider.svg" width="100%" height="4"/>
+<img src="david2456jimenez-droid/assets/divider.svg" width="100%" height="4"/>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=david2456jimenez-droid&show_icons=true&hide_border=true&locale=es&bg_color=0d1117&title_color=ef476f&icon_color=ffd166&text_color=a8a3c7&ring_color=7b5cff" alt="Stats"/>
